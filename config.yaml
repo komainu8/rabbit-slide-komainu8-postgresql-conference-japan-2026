@@ -5,7 +5,7 @@ tags: [rabbit, postgresql, groonga, pgroonga, pgcon26j, fts]
 presentation_date: 2026-11-27
 presentation_start_time:
 presentation_end_time:
-version: 1.0.1
+version: 1.0.3
 licenses: [CC-BY-SA-4.0, CC-BY-3.0]
 slideshare_id:
 speaker_deck_id:

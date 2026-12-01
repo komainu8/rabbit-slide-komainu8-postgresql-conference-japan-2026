@@ -1,0 +1,93 @@
+= 意味で検索することで表記揺れは\n解決できるのでしょうか？
+
+: author
+   堀本 泰弘
+: institution
+   株式会社クリアコード
+: content-source
+   PostgreSQL Conference Japan 2026
+: date
+   2026-11-27
+#: allotted-time
+#   45m
+#: start-time
+#   2026-11-27T16:20:00+09:00
+#: end-time
+#   2026-11-27T17:10:00+09:00
+: theme
+   .
+
+= 目次
+
+(1) 表記揺れの問題
+(2) 解決方法と対策
+(3) 検証
+
+= 表記揺れの問題
+
+  # image
+  # src = images/problem_spelling_variation-print.png
+  # relative_height = 100
+
+= 表記揺れの問題
+
+* ユーザーが知りたいことと、文書に書かれている表現は必ずしも一致しない
+* 自然言語なので、同じ意味でも表現が異なることはよくある
+
+= 解決方法と対策
+
+  # image
+  # src = images/resolved_methods.png
+  # relative_height = 100
+
+= 解決方法と対策
+
+* 従来は正規化と辞書を用いて解決
+* 近年は意味で検索する方法も表現が異なる\n文書を発見する手段に
+* しかし、意味での検索は正規化や辞書の単純な上位互換ではない
+
+= 検証
+
+* 「正規化・辞書による検索」と「意味検索」\n結果にどのような違いがあるのか？
+
+= 検証
+
+実際にテストデータを使って検証
+
+* 各々の方式の特徴、得手不得手
+* どのようなケースで効果が見込めるのか
+
+= 検証：検証対象
+
+  # image
+  # src = images/test_scope.png
+  # relative_height = 100
+
+= 検証：検証項目
+
+(1) 表記や表現が異なっても、意図した文書を検索できるか
+(2) 意味の近い別の文書を誤って返さないか
+(3) 正規化・辞書による方法と意味による検索で、得意・不得意に違いがあるか
+(4) PGroongaとpgvectorで、同じモデルを使っても順位や検索結果が変わるか
+
+= 検証：検索方式
+
+  # image
+  # src = images/four_search_methods.png
+  # relative_height = 100
+
+= 検証：比較条件
+
+PGroongaとpgvectorの比較では\n次の条件をそろえる
+
+* 同一の検索語と文書集合
+* 同一の埋め込みモデル
+
+= 検証：結果
+
+当日発表予定
+
+= 検証：検証の再現
+
+* 検証に使用した環境・データ・スクリプト
+  * https://github.com/komainu8/rabbit-slide-komainu8-postgresql-conference-japan-2026

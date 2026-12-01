@@ -1,6 +1,6 @@
 ---
 id: postgresql-conference-japan-2026
-base_name: does-sematic-search-resolve-spelling-variation
+base_name: does-semantic-search-resolve-spelling-variation
 tags: [rabbit, postgresql, groonga, pgroonga, pgcon26j, fts]
 presentation_date: 2026-11-27
 presentation_start_time:
